@@ -1,0 +1,2 @@
+## Easystat
+EasyStat integrates multiple steps such as analysis of variance, non-parametric tests, significance markers, and ggplot plotting, and combines them to try to simplify and produce accurate and beautiful presentation-level basic graphics. At present, there are a variety of visualization methods such as box plots, column charts, stacked column charts, etc. The way to add distinctive marks can be to select letter marks or use lines.
